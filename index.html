@@ -1,0 +1,67 @@
+
+
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOLE SCORE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101820;color:white;font-family:Arial,sans-serif}
+header{background:#087d45;padding:22px 15px;text-align:center}
+header h1{margin:0;font-size:29px}
+header p{margin:7px 0 0}
+nav{display:flex;justify-content:space-around;background:#1b2934;padding:15px 4px}
+nav button{background:none;border:0;color:white;font-weight:bold;font-size:13px}
+main{padding:15px}
+h2{font-size:19px}
+.match{background:#1b2934;padding:17px;margin:12px 0;border-radius:12px}
+.league{color:#a8c7b8;font-size:13px}
+.score{display:flex;justify-content:space-between;align-items:center;margin-top:15px;font-size:17px;font-weight:bold}
+.result{font-size:23px;color:#35db87}
+.live{color:#35db87;font-size:12px;margin-top:12px}
+footer{text-align:center;color:#aaa;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>⚽ GOLE SCORE</h1>
+<p>Football Scores Around The World</p>
+</header>
+<nav>
+<button onclick="show('LIVE SCORES')">LIVE</button>
+<button onclick="show('TODAY MATCHES')">TODAY</button>
+<button onclick="show('UPCOMING')">UPCOMING</button>
+</nav>
+<main>
+<h2 id="heading">⚽ MATCH RESULTS</h2>
+<div class="match">
+<div class="league">🏆 ENGLISH PREMIER LEAGUE</div>
+<div class="score"><span>Arsenal</span><span class="result">2 - 1</span><span>Chelsea</span></div>
+<div class="live">● FINISHED</div>
+</div>
+<div class="match">
+<div class="league">🏆 LA LIGA</div>
+<div class="score"><span>Real Madrid</span><span class="result">3 - 0</span><span>Valencia</span></div>
+<div class="live">● FINISHED</div>
+</div>
+<div class="match">
+<div class="league">🏆 SERIE A</div>
+<div class="score"><span>Inter</span><span class="result">1 - 1</span><span>Milan</span></div>
+<div class="live">● LIVE</div>
+</div>
+<div class="match">
+<div class="league">🏆 BUNDESLIGA</div>
+<div class="score"><span>Bayern</span><span class="result">VS</span><span>Dortmund</span></div>
+<div class="live">● UPCOMING</div>
+</div>
+</main>
+<footer>GOLE SCORE © 2026<br>All Football. One Place.</footer>
+<script>
+function show(name){
+document.getElementById('heading').innerText='⚽ '+name;
+}
+</script>
+</body>
+</html>
